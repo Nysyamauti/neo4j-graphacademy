@@ -3,14 +3,14 @@
 # 01 - Course Neo4j Fundamentals
 
 ## ✏️ About
-Covers fundamental Neo4j concepts such as graph models, basic Cypher querying, nodes, relationships, labels, and properties.
+The course consists of seven core lessons that cover fundamental Neo4j concepts such as graph models, basic Cypher querying, nodes, relationships, labels, and properties.
 
 ## 🗺️ Module paths
 | # | Module | Folder | Status |
 |---|---|---|---|
-| 01 | Graph Thinking | [01-graph-thinking](./01-graph-thinking/) | ⏳ Not started |
-| 02 | Querying Graphs | [02-querying-graphs](./02-querying-graphs/) | ⏳ Not started |
-| 03 | Exploring Neo4j | [03-exploring-neo4j](./03-exploring-neo4j/) | ⏳ Not started |
+| 01 | **Graph Thinking** | [01-graph-thinking](./01-graph-thinking/) | ⏳ Not started |
+| 02 | **Querying Graphs** | [02-querying-graphs](./02-querying-graphs/) | ⏳ Not started |
+| 03 | **Exploring Neo4j** | [03-exploring-neo4j](./03-exploring-neo4j/) | ⏳ Not started |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
