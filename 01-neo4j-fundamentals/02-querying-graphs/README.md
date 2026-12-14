@@ -2,11 +2,17 @@
 
 # 02 - Querying Graphs
 
-## ✏️ About
+## 📌 Learning objectives
+- The Cypher syntax.
+- Pattern matching.
+- How to use `MATCH` to read data.
+- How to use `MERGE` to write data.
 
 ## 🗺️ Lesson paths
 | # | Lesson | Description | Folder | Status |
 |---|---|---|---|---|
+| 01 | **Reading Graphs** | Covers the use of MATCH for reading data | [01-reading-graphs](./01-reading-graphs/) | ⏳ Not started |
+| 02 | **Pattern Matching** | Covers the fundamentals of pattern matching | [02-pattern-matching](./02-pattern-matching/) | ⏳ Not started |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
