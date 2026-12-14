@@ -17,7 +17,7 @@ This repository contains projects, queries, and study notes covering native grap
 
 | # | Course | Description | Folder | Status |
 |---|---|---|---|---|
-| 01 | **Neo4j Fundamentals** | Covers Neo4j fundamentals: graph databases, nodes, relationships, and Cypher queries | [01-neo4j-fundamentals](./01-neo4j-fundamentals/) | ⏳ Not started |
+| 01 | **Neo4j Fundamentals** | Covers Neo4j fundamentals: graph databases, nodes, relationships, and Cypher queries | [01-neo4j-fundamentals](./01-neo4j-fundamentals/) | 🚧 In progress |
 | 02 | **Cypher Fundamentals** | Covers the core syntax and main uses of the Cypher query language | [02-cypher-fundamentals](./02-cypher-fundamentals/) | ⏳ Not started |
 | 03 | **Graph Data Modeling Fundamentals** | Covers turning domain questions into nodes, relationships, and properties using best practices | [03-graph-data-modeling-fundamentals](./03-graph-data-modeling-fundamentals/) | ⏳ Not started |
 | 04 | **Importing Data Fundamentals** | Covers how to load and structure data from external sources into Neo4j | [04-importing-data-fundamentals](./04-importing-data-fundamentals/) | ⏳ Not started |
