@@ -31,7 +31,7 @@ This repository contains projects, queries, and study notes covering native grap
 - **Optional:** An alternative is using [**Neo4j Desktop**](https://neo4j.com)
 
 ## 📎 Resources
-- 📚 **Course path:** [Neo4j GraphAcademy](https://graphacademy.neo4j.com/certifications/neo4j-certification)
+- 📚 **GraphAcademy path:** [Neo4j GraphAcademy](https://graphacademy.neo4j.com/certifications/neo4j-certification)
 - 📄 **Official documentation:** [Neo4j documentation](https://neo4j.com/docs/)
 
 ## 👤 Author
